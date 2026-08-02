@@ -37,6 +37,9 @@
 - title: Honors and Awards
   type: time_table
   contents:
+    - year: 2026
+      items: 
+      - Baidu IDG Science and Technology Progress Award
     - year: 2023
       items: 
       - Outstanding Paper Award of CSIG
